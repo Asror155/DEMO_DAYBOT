@@ -1,1 +1,2 @@
 aiogram==3.13.1
+faster-whisper==1.2.1
